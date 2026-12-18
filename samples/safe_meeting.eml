@@ -1,0 +1,20 @@
+Return-Path: <priya@acme-corp.com>
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=acme-corp.com; dkim=pass header.d=acme-corp.com; dmarc=pass
+From: Priya Sharma <priya@acme-corp.com>
+To: you@acme-corp.com
+Subject: Notes from today's project meeting
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi Kishore,
+
+Thanks for joining the meeting this afternoon. Here is a quick summary:
+
+- We agreed to finish the log parsing module by Friday.
+- Ravi will review the dashboard design on Monday.
+- Next meeting is Thursday at 3 PM in room 4B.
+
+The agenda and slides are on our team wiki: https://wiki.acme-corp.com/projects/logs
+
+See you then,
+Priya
